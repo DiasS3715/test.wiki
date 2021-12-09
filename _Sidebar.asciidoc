@@ -1,4 +1,4 @@
 == Teste Slide
 
-* link:./meets/Meets[Meets]
-* link:./adrs/adrs[ADRS]
+* link:./Meets[Meets]
+* link:./adrs[ADRS]
