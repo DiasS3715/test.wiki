@@ -1,4 +1,6 @@
-== Teste Slide
+== Teste Slidaeeeeeeeeee
 
 * link:./Meets[Meets]
 * link:./adrs[ADRS]
+* link:./test2[Test2 with index]
+* link:./test2/a[Test2 with a.asciidoc]
